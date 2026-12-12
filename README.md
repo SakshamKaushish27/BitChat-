@@ -16,3 +16,6 @@ An Android messaging app for offline communication during disasters and network 
 | Nostr / Noise protocol integration | Future |
 
 The current MVP uses Bluetooth Classic (RFCOMM) sockets, so phones must be paired in Android Bluetooth settings first. Moving to BLE for pairing-free discovery is on the roadmap.
+
+## Current Development ##
+The app as of now is capable of connecting with new devices one at a time and can also retain memory about their chat. It shows the timestamp of when the message was transferred or received. Retaining memory was a difficult part because I was unable to store the data in database. I planned to have a serverless service so in order to achieve this I made the app store data locally on the device itself. But I am worried about the high usage of storage so currently it is planned to work for emergency and vulnerable situtaion.
